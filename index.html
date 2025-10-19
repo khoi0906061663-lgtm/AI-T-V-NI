@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coze Chatbot Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fa;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0047ab;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+    main {
+      text-align: center;
+      margin-top: 60px;
+    }
+    footer {
+      text-align: center;
+      padding: 10px;
+      color: #888;
+      font-size: 14px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>💬 Chatbot Coze Demo</h1>
+  </header>
+
+  <main>
+    <p>Xin chào! Bạn có thể trò chuyện với bot ngay bên dưới góc màn hình.</p>
+  </main>
+
+  <footer>
+    © 2025 - Demo Chatbot Coze trên GitHub Pages
+  </footer>
+
+  <!-- Thư viện Coze SDK -->
+  <script src="https://sf-cdn.coze.com/obj/unpkg-va/flow-platform/chat-app-sdk/1.2.0-beta.6/libs/oversea/index.js"></script>
+
+  <!-- Cấu hình chatbot -->
+  <script>
+    new CozeWebSDK.WebChatClient({
+      config: {
+        bot_id: '7562831447330242578', // 👉 thay bằng ID bot của bạn
+      },
+      componentProps: {
+        title: 'Trợ lý Coze',
+      },
+      auth: {
+        type: 'token',
+        token: 'pat_pat_k5hwX6ut2aY6dxj1HO9XM6OFVR3xoxXaItLarLh9HF4m33ihhx8E2cm1SWRLhZVx', // 👉 thay bằng token của bạn (tạm thời)
+        onRefreshToken: function () {
+          return 'pat_pat_k5hwX6ut2aY6dxj1HO9XM6OFVR3xoxXaItLarLh9HF4m33ihhx8E2cm1SWRLhZVx'
+        }
+      }
+    });
+  </script>
+</body>
+</html>
